@@ -1,0 +1,6 @@
+{
+  "name": "Masjid Connect - Official App Download",
+  "description": "Official landing page to download the Masjid Connect Android App with prayer times, Qibla compass, Quran, and community updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
